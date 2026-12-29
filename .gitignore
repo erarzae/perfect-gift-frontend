@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local backups - do not deploy
+/backups/
+/public/images-backup/
+/public/images/
+/src/app/page.backup.tsx
